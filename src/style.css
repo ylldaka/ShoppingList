@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings: "GRAD" 0;
+}
+:root {
+  --myPurple: #39134f;
+}
+
+.one {
+  margin: 2% auto;
+  max-width: 600px;
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+.data > button {
+  background-color: var(--myPurple);
+  border: 0;
+  padding: 20px;
+  height: 44px;
+  width: 104px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  color: whitesmoke;
+  border-radius: 12px;
+}
+.data > input {
+  flex: 1;
+  height: 44px;
+  box-sizing: border-box;
+  border: 2px solid #e4dee8;
+  border-radius: 8px;
+  padding-left: 2%;
+  font-size: 18px;
+  font-weight: 450;
+  /* color: #827989; */
+}
+.data > input::placeholder {
+  margin: 20px;
+}
+.data {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+.empty {
+  margin: 10px 0;
+  font-size: 18px;
+}
+h1 {
+  color: #39134f;
+  font-weight: 600;
+}
+.results {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.results > div {
+  width: 100%;
+  min-height: 56px;
+  border: 1px solid black;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+  padding: 2%;
+  align-items: center;
+}
+.results > div > p {
+  flex: 1;
+  text-align: left;
+  padding: 0 0 0 10px;
+}
+.results > div > button {
+  width: 36px;
+  height: 36px;
+  font-size: 25px;
+  color: #a32f35;
+  background-color: #fceced;
+  border: 0;
+  border-radius: 5px;
+}
+.results > div > input {
+  height: 30px;
+  width: 30px;
+  /* -webkit-appearance: none;
+  appearance: none; */
+  /* border: 1px solid #4b285f; */
+  accent-color: #4b285f;
+}
+.bought {
+  color: grey;
+}
